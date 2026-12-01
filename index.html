@@ -1,0 +1,71 @@
+<html>
+<head><title>Student Form</title>
+</head>
+<style>
+    body{
+        background-color:#292044;
+        font-family:Arial, Helvetica, sans-serif;
+        }
+        .form-Contanier{
+            width:400px;
+            margin:100px auto;
+            padding:30px;
+            text-align:center;
+        }
+        h2{
+            color:#00aaff;
+            font-size:20px;
+        }
+        label {
+            color: #d4c68a;
+            font-size: 20px;
+        }
+        input[type="text"],
+        input[type="number"]{
+            padding:12px;
+            width:200px;
+            border:none;
+            border-radius:5px;
+            margin:10px;
+        }
+        input[type="submit"] {
+            background-color: #55c9f5;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        input[type="submit"]:hover {
+            background-color: #0099cc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h2>Student Form</h2>
+
+        <form action="p3.php" method="post">
+
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" name="age" required>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
